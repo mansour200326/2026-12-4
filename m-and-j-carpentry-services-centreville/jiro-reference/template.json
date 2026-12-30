@@ -1,0 +1,19 @@
+{
+  "slug": "interior-design-studio-website-oriel",
+  "name": "Interior Design Studio Website - Oriel",
+  "preview_url": "https://jiro.build/preview/template/real-estate-construction/interior-design-studio-website-oriel",
+  "reference_image": "jiro-reference/template.jpg",
+  "reference_images_extra": ["jiro-reference/template-hero.webp"],
+  "reference_note": "template.jpg = the live Oriel preview at 1440x900, one viewport per 900 px of scroll, stacked top to bottom (captured 28 Dec 2026 for an earlier Oriel build; same template, untouched). template-hero.webp = Jiro's own thumbnail of the hero after the loader. The Jiro MCP was still connecting during this build, so the template source came from the untouched raw payload saved on 27 Dec (backups/jiro-raw/piarina-hennessey-interior-design/template/oriel-part1.json, parts_total 1), copied to backups/jiro-raw/m-and-j-carpentry-services-centreville/template/.",
+  "candidates_viewed": [
+    "jiro-reference/candidates/interior-design-studio-website-oriel.webp",
+    "jiro-reference/candidates/furniture-showroom-landing-page-hg.webp",
+    "jiro-reference/candidates/moving-and-relocation-expert-personal-website-moreno.webp",
+    "jiro-reference/candidates/construction-company-agency-landing-page-konstuck.webp",
+    "jiro-reference/candidates/construction-companies-landing-page-brizon.webp",
+    "jiro-reference/candidates/fencing-company-website-postline.webp",
+    "jiro-reference/candidates/solo-plumber-service-dunny.webp",
+    "jiro-reference/candidates/roofing-and-home-renovation-landing-page-ziroroof.webp"
+  ],
+  "supplementary": []
+}
