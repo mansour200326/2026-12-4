@@ -1,0 +1,17 @@
+{
+  "slug": "accountant-portfolio-landing-page-dymas",
+  "name": "Accountant Portfolio Landing Page - Dymas",
+  "preview_url": "https://jiro.build/preview/template/portfolio/accountant-portfolio-landing-page-dymas",
+  "reference_image": "jiro-reference/template.jpg",
+  "reference_image_first_viewport": "jiro-reference/template-first.webp",
+  "candidates_viewed": [
+    "accountant-portfolio-landing-page-dymas",
+    "business-consulting-agency-landing-page-consutech",
+    "business-growth-consulting-agency-landing-page-lumora",
+    "law-firm-website-marlowe-hart",
+    "finance-management-landing-page-finsyc",
+    "investment-firm-landing-page-bluepeak"
+  ],
+  "supplementary": [],
+  "source_note": "Jiro MCP did not connect in this session (2026-12-31). The candidate thumbnails are the cdn.jiro.build images saved by the earlier accountant builds, copied into candidates/ and viewed again with Read. The template code is the untouched get_component payload already in backups/jiro-raw (identical in the Glencoe and Decatur backups), copied to backups/jiro-raw/mao-tax-and-accounting-services-atlanta/template/."
+}
