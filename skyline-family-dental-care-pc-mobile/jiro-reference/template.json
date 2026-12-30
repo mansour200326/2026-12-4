@@ -1,0 +1,16 @@
+{
+  "slug": "dental-clinic-landing-page-dental",
+  "name": "Dental Clinic Landing Page - Dental",
+  "preview_url": "https://jiro.build/preview/template/health-wellness/dental-clinic-landing-page-dental",
+  "reference_image": "jiro-reference/template.jpg",
+  "reference_image_mobile": "jiro-reference/template-mobile-first.webp",
+  "candidates_viewed": [
+    "dental-clinic-landing-page-dental (jiro-reference/candidates/dental-clinic-landing-page-dental.jpg + live preview screenshots)",
+    "physiotherapy-clinic-landing-page-movewell (jiro-reference/candidates/physiotherapy-clinic-landing-page-movewell.jpg)",
+    "longevity-wellness-landing-page-olea (jiro-reference/candidates/longevity-wellness-landing-page-olea.jpg)",
+    "personal-gym-trainer-landing-page-morrison (jiro-reference/candidates/personal-gym-trainer-landing-page-morrison.jpg)",
+    "therapy-and-spa-landing-page-glowence (jiro-reference/candidates/therapy-and-spa-landing-page-glowence.webp)"
+  ],
+  "supplementary": [],
+  "source_note": "Jiro MCP returned 401 (needs OAuth, non-interactive session) so get_component could not run; the template was ported from its live preview (full-page scroll screenshots in /tmp, stacked in template.jpg). Re-fetch raw files once the jiro MCP is re-authorised."
+}
