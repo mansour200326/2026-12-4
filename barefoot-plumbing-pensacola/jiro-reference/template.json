@@ -1,0 +1,19 @@
+{
+  "slug": "plumber-agency-landing-page-poolish",
+  "name": "Plumber Agency Landing Page - Poolish",
+  "preview_url": "https://jiro.build/preview/template/local-services/plumber-agency-landing-page-poolish",
+  "page_url": "https://jiro.build/templates/local-services/plumber-agency-landing-page-poolish",
+  "reference_image": "jiro-reference/template.jpg",
+  "reference_image_first_screen": "jiro-reference/template-first.webp",
+  "reference_thumbnail": "jiro-reference/template-thumb.webp",
+  "reference_note": "template.jpg = full-page capture of the live Jiro preview (same file saved on earlier Poolish builds; the Testimonials block shows blank orange in a static capture because it is scroll-revealed). The Jiro MCP would not connect this run, so the raw Poolish payload saved from Jiro on earlier builds was used (copied to backups/jiro-raw/barefoot-plumbing-pensacola/template/).",
+  "candidates_viewed": [
+    "jiro-reference/candidates/plumber-agency-landing-page-poolish.webp",
+    "jiro-reference/candidates/solo-plumber-service-dunny.webp",
+    "jiro-reference/candidates/hvac-and-ac-repair-landing-page-airfix.webp",
+    "jiro-reference/candidates/pest-control-agency-landing-page-pestguard.webp",
+    "jiro-reference/candidates/construction-company-agency-landing-page-konstuck.webp",
+    "jiro-reference/candidates/cleaning-agency-landing-page-cleaners.webp"
+  ],
+  "supplementary": []
+}
