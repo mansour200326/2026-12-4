@@ -1,0 +1,17 @@
+{
+  "slug": "kids-learning-academy-landing-page-playora",
+  "name": "Kids Learning Academy Landing Page - Playora",
+  "preview_url": "https://jiro.build/preview/template/education-careers/kids-learning-academy-landing-page-playora",
+  "reference_image": "jiro-reference/template.png",
+  "extra_reference_images": ["jiro-reference/template-thumb.webp"],
+  "candidates_viewed": [
+    "jiro-reference/candidates/kids-learning-academy-landing-page-playora.webp",
+    "jiro-reference/candidates/pet-daycare-landing-page-pawvie.webp",
+    "jiro-reference/candidates/artisan-gelato-shop-website-polka.webp",
+    "jiro-reference/candidates/ai-english-learning-tutor-landing-page-learnai.webp",
+    "jiro-reference/candidates/longevity-wellness-landing-page-olea.webp",
+    "jiro-reference/candidates/house-cleaning-landing-page-claritas.webp"
+  ],
+  "supplementary": [],
+  "source_note": "Jiro MCP needed sign-in and did not connect in this non-interactive session (2026-12-31). The raw Playora template files came from the local raw cache (fetched with mcp__jiro__get_component by earlier childcare builds) and were copied untouched to backups/jiro-raw/walnut-grove-preschool-benton/template/. The candidate thumbnails are cached cdn.jiro.build thumbnails from earlier builds."
+}
