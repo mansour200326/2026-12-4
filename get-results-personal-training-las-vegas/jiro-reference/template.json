@@ -1,0 +1,19 @@
+{
+  "slug": "personal-gym-trainer-landing-page-morrison",
+  "name": "Personal Gym Trainer Landing Page - Morrison",
+  "preview_url": "https://jiro.build/preview/template/health-wellness/personal-gym-trainer-landing-page-morrison",
+  "reference_image": "jiro-reference/template.webp",
+  "reference_image_fullpage": "jiro-reference/template-live-fullpage.webp",
+  "candidates_viewed": [
+    "personal-gym-trainer-landing-page-morrison",
+    "fat-loss-and-energy-saving-landing-page-lossgain",
+    "life-coach-landing-page-kane",
+    "personal-yoga-trainer-portfolio-patrick",
+    "golf-sport-club-landing-page-links",
+    "longevity-wellness-landing-page-olea",
+    "contemporary-dance-studio-website-aerine",
+    "mindfulness-landing-page-design-solra"
+  ],
+  "supplementary": [],
+  "source_note": "Jiro MCP needed auth and did not connect this session. Raw template = the untouched Jiro get_component payload cached on this box (backups/jiro-raw/goals-fitness/template, md5 338d0b36... identical), copied to backups/jiro-raw/get-results-personal-training-las-vegas/template/. Candidate images are the Jiro CDN thumbnails cached from earlier fitness builds, copied into jiro-reference/candidates/ and viewed."
+}
