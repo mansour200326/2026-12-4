@@ -1,0 +1,18 @@
+{
+  "slug": "open-air-portrait-photography-studio-website-ostra",
+  "name": "Open Air Portrait Photography Studio Website - Ostra",
+  "preview_url": "https://jiro.build/preview/template/portfolio/open-air-portrait-photography-studio-website-ostra",
+  "reference_image": "jiro-reference/template.png",
+  "reference_image_mobile": "jiro-reference/template-mobile.webp",
+  "thumbnail": "jiro-reference/candidates/open-air-portrait-photography-studio-website-ostra.webp",
+  "candidates_viewed": [
+    "jiro-reference/candidates/open-air-portrait-photography-studio-website-ostra.webp",
+    "jiro-reference/candidates/photography-portfolio-landing-page-capture.webp",
+    "jiro-reference/candidates/architectural-photography-studio-website-velin.webp",
+    "jiro-reference/candidates/videography-portfolio-landing-page-brooks.webp",
+    "jiro-reference/candidates/wedding-film-studio-website-solenne.webp",
+    "jiro-reference/candidates/video-photography-agency-landing-page.webp"
+  ],
+  "supplementary": [],
+  "source_note": "Jiro MCP needed sign-in during this run. Thumbnails and the untouched raw template (part1/part2 + files) were copied from the box's earlier MCP fetches (backups/jiro-raw/ashley-iverson-photography-central-wisconsin/template)."
+}
