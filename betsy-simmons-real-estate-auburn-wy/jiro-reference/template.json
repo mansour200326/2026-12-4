@@ -1,0 +1,22 @@
+{
+  "slug": "real-estate-listing-website-luxterra",
+  "name": "Real Estate Listing Website - Luxterra",
+  "preview_url": "https://jiro.build/preview/template/real-estate-construction/real-estate-listing-website-luxterra",
+  "reference_image": "jiro-reference/template.png",
+  "reference_walk": "jiro-reference/template-walk.webp",
+  "reference_thumbnail": "jiro-reference/template-thumb.webp",
+  "candidates_viewed": [
+    "real-estate-listing-website-luxterra",
+    "real-estate-agent-personal-website-anderson",
+    "real-estate-landing-page-oeste",
+    "real-estate-landing-page-ospey",
+    "luxury-real-estate-website-altura",
+    "london-luxury-estate-agency-website-ashcombe",
+    "premium-residential-property-landing-page-estemate",
+    "real-estate-agency-website-doma",
+    "boutique-brick-apartments-website-kilnworth"
+  ],
+  "excluded_same_city": [],
+  "supplementary": [],
+  "source_note": "Jiro MCP did not connect in this session; the raw Luxterra files were taken from the untouched Jiro payload already on the box (backups/jiro-raw/pristine-interior-ruchi/template-r2-luxterra/prompt_full.md), copied to backups/jiro-raw/betsy-simmons-real-estate-auburn-wy/template/."
+}
